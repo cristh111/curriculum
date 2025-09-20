@@ -1,0 +1,45 @@
+body {
+  background: linear-gradient(135deg, #427db8, #27496d);
+  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+.titulo-evento {
+  font-weight: 700;
+  color: #ffd369;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.mesa-card .card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease-in-out;
+  background: #fff;
+  color: #333;
+}
+
+.mesa-card .card:hover {
+  transform: scale(1.05);
+}
+
+.mesa-titulo {
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: #27496d;
+}
+
+.highlight {
+  background-color: #ffd369;
+  border-radius: 5px;
+  padding: 2px 6px;
+  font-weight: bold;
+  color: #222;
+}
+
+#resultadoBusqueda {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ffd369;
+}
